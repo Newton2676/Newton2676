@@ -2,8 +2,6 @@
 🎓 5th-year Engineering Student @ [ESILV](https://www.esilv.fr/) \
 🤗 Hugging Face → [Newton2676](https://huggingface.co/Newton2676)
 
-### 🐙 On GitHub — [github.com/Newton2676](https://github.com/Newton2676)
-
 ---
 
 #### 📊 Projet Analyse de Données
