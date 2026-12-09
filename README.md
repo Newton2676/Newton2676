@@ -5,5 +5,4 @@
 ---
 
 ## 📈 GitHub Stats
-
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Newton2676&layout=compact&theme=tokyonight&hide_border=true)
